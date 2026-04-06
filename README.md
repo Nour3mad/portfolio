@@ -10,9 +10,9 @@ Frameworks: ASP.NET Core 8.0, Entity Framework Core.
 
 Architecture: Clean Architecture, Repository Pattern, Unit of Work.
 
-##Tools: Git/GitHub, Swagger, Postman, JWT Security.
+Tools: Git/GitHub, Swagger, Postman, JWT Security.
 
-#Key Features & Sections
+Key Features & Sections
 Dynamic Skillset: A categorized display of my technical stack, emphasizing my proficiency in the .NET ecosystem.
 
 Project Gallery: Highlighting my graduation project (HireUp) and other backend-heavy applications.
