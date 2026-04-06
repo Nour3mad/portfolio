@@ -1,16 +1,31 @@
-# React + Vite
+# Project Name: Personal Portfolio
+## Overview
+This is my professional portfolio website, built to showcase my journey as a **Full-Stack .NET Developer**. While the front-end provides a sleek user interface, this project serves as a gateway to my technical expertise in **Backend Architecture**, **Database Design**, and **Cloud Integration**.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Tech Stack
+* **Frontend:** React.js, Framer Motion, CSS3.
+* **Core Expertise:** C#, ASP.NET Core 8.0, EF Core.
 
-Currently, two official plugins are available:
+Frameworks: ASP.NET Core 8.0, Entity Framework Core.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Architecture: Clean Architecture, Repository Pattern, Unit of Work.
 
-## React Compiler
+##Tools: Git/GitHub, Swagger, Postman, JWT Security.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+#Key Features & Sections
+Dynamic Skillset: A categorized display of my technical stack, emphasizing my proficiency in the .NET ecosystem.
 
-## Expanding the ESLint configuration
+Project Gallery: Highlighting my graduation project (HireUp) and other backend-heavy applications.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Responsive Design: Fully optimized for all devices (Mobile, Tablet, Desktop).
+
+Contact Integration: A functional contact section for professional inquiries.
+
+Engineering Focus (The Backend Mindset)
+As a Backend-focused developer, I designed this portfolio to reflect my commitment to Clean Code and organized structure. Even in a frontend project, I prioritize:
+
+Modular Component Structure: Making the code reusable and easy to maintain.
+
+Performance Optimization: Ensuring fast loading times and smooth transitions using Framer Motion.
+
+Professional Documentation: Providing clear insights into the "how" and "why" behind my code.
